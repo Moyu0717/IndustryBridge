@@ -100,7 +100,10 @@ Model Context Protocol, OpenAlex, Groq / Cloudflare Workers AI (via our router)
 
 ## Testing instructions for judges
 
-You need to be a site admin of a Jira Cloud site (Rovo enabled for the agent part).
+You need to be a site admin of a Jira Cloud site.
+
+The Rovo agents need a Jira Standard, Premium or Enterprise site (a free trial works). On Jira Free, all six
+IndustryBridge tabs and the overview page still work; only the Rovo chat is unavailable.
 
 1. Open the install link, choose your Jira site, approve the scopes.
 2. Create an issue with this text (fictional company, demo data):
@@ -116,8 +119,8 @@ You need to be a site admin of a Jira Cloud site (Rovo enabled for the agent par
      https://github.com/Moyu0717/IndustryBridge/blob/main/jira-app/sample-issue.md, then click **Compare proposals**.
    - **Agent team**: the seven Rovo agents and what each one does.
 4. Project sidebar or the project's tab bar: **IndustryBridge overview**.
-5. Rovo chat on the issue: pick **IndustryBridge Concierge**, ask "Who can solve this issue?" or "Scope this issue
-   and recommend a route".
+5. Rovo chat on the issue (not on Jira Free): pick **IndustryBridge Concierge**, ask "Who can solve this
+   issue?" or "Scope this issue and recommend a route".
 
 Bridge plan, Student team, Proposals and the overview page do not use our AI budget, so try those first. Brief & route
 and Hackathon use AI on a shared daily free-tier budget; if they say the AI is busy, wait a minute and retry.
@@ -129,6 +132,11 @@ and Hackathon use AI on a shared daily free-tier budget; if they say the AI is b
 Record on a **production** install (no DEV tag), in project IBD "IndustryBridge Demo", issue IBD-1. Read the lines;
 actions are in brackets.
 
+- **Rovo part:** record it on the site that has issue MOBL-58, and check first that Rovo chat still opens there. A site
+  on Jira Free cannot show it.
+- **AI results change from run to run:** for the readiness score, the missing items and the recommended route, read what
+  is on screen. Words in {curly braces} are the ones to fill in.
+
 **0:00 Problem (15 s)**
 "This is a factory's Jira. They track problems here, like this one: their solder joint inspection flags thousands of
 good joints, and real defects still slip through. Who can solve it? Finding out usually takes weeks."
@@ -136,9 +144,9 @@ good joints, and real defects still slip through. Who can solve it? Finding out 
 
 **0:15 Brief & route (30 s)**
 [Open IndustryBridge, Brief & route, Generate brief.]
-"IndustryBridge for Jira starts by scoping the problem. The AI writes a structured brief, scores it 67 percent ready,
-lists what's missing, like budget and timeline, and recommends a route: here, a solution company, with the
-alternatives and why."
+"IndustryBridge for Jira starts by scoping the problem. The AI writes a structured brief, scores it {score on screen}
+percent ready, lists what's missing, like {one or two gaps on screen}, and recommends a route: here, {route on
+screen}, with the alternatives and why."
 
 **0:45 Bridge plan (40 s)**
 [Bridge plan tab, Build Bridge plan, click through Experts, Companies, Evidence.]
@@ -159,7 +167,7 @@ hackathons, and plans a balanced student team with a reason for every seat."
 conflicts: this cheap cloud bid breaks the on-premise rule."
 
 **2:20 Rovo (25 s)**
-[Rovo chat, IndustryBridge Concierge, "Who can solve this issue?"]
+[On the MOBL-58 site: Rovo chat, IndustryBridge Concierge, "Who can solve this issue?"]
 "Everything is also a Rovo agent team, a concierge and six specialists with ten actions, and an MCP server, so you can just ask."
 
 **2:45 Overview and close (15 s)**
