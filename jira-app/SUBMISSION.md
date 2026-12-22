@@ -102,7 +102,7 @@ Model Context Protocol, OpenAlex, Groq / Cloudflare Workers AI (via our router)
 
 You need to be a site admin of a Jira Cloud site.
 
-The Rovo agents need a Jira Standard, Premium or Enterprise site (a free trial works). On Jira Free, all six
+The Rovo agents need a Jira Standard, Premium or Enterprise site with Rovo on (a free trial works). On Jira Free, all six
 IndustryBridge tabs and the overview page still work; only the Rovo chat is unavailable.
 
 1. Open the install link, choose your Jira site, approve the scopes.
@@ -119,8 +119,8 @@ IndustryBridge tabs and the overview page still work; only the Rovo chat is unav
      https://github.com/Moyu0717/IndustryBridge/blob/main/jira-app/sample-issue.md, then click **Compare proposals**.
    - **Agent team**: the seven Rovo agents and what each one does.
 4. Project sidebar or the project's tab bar: **IndustryBridge overview**.
-5. Rovo chat on the issue (not on Jira Free): pick **IndustryBridge Concierge**, ask "Who can solve this
-   issue?" or "Scope this issue and recommend a route".
+5. Rovo chat on the issue (not on Jira Free): pick **IndustryBridge Concierge**, ask "Who can solve this issue?" or "Scope this issue
+   and recommend a route".
 
 Bridge plan, Student team, Proposals and the overview page do not use our AI budget, so try those first. Brief & route
 and Hackathon use AI on a shared daily free-tier budget; if they say the AI is busy, wait a minute and retry.
@@ -133,7 +133,10 @@ Record on a **production** install (no DEV tag), in project IBD "IndustryBridge 
 actions are in brackets.
 
 - **Rovo part:** record it on the site that has issue MOBL-58, and check first that Rovo chat still opens there. A site
-  on Jira Free cannot show it.
+  on Jira Free cannot show it. Before recording, open MOBL-58, pick **IndustryBridge Concierge** and try:
+  1. "What stage is this issue at?" It should name the stage from the issue's labels, or say it cannot see them and
+     point to the Agent team tab. If it runs a tool such as scope-issue or guesses a stage, the fix is not live there.
+  2. "Who can solve this issue?" This is the question to record.
 - **AI results change from run to run:** for the readiness score, the missing items and the recommended route, read what
   is on screen. Words in {curly braces} are the ones to fill in.
 
@@ -167,7 +170,7 @@ hackathons, and plans a balanced student team with a reason for every seat."
 conflicts: this cheap cloud bid breaks the on-premise rule."
 
 **2:20 Rovo (25 s)**
-[On the MOBL-58 site: Rovo chat, IndustryBridge Concierge, "Who can solve this issue?"]
+[On MOBL-58: Rovo chat, IndustryBridge Concierge, ask "Who can solve this issue?" and show the answer.]
 "Everything is also a Rovo agent team, a concierge and six specialists with ten actions, and an MCP server, so you can just ask."
 
 **2:45 Overview and close (15 s)**
