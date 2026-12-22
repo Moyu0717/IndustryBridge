@@ -133,7 +133,8 @@ Record on a **production** install (no DEV tag), in project IBD "IndustryBridge 
 actions are in brackets.
 
 - **Rovo part:** record it on the site that has issue MOBL-58, and check first that Rovo chat still opens there. A site
-  on Jira Free cannot show it. Before recording, open MOBL-58, pick **IndustryBridge Concierge** and try:
+  on Jira Free cannot show it. If only the DEV version is installed there, install the production version first with
+  the install link. Then open MOBL-58, pick the **IndustryBridge Concierge** without a DEV tag and try:
   1. "What stage is this issue at?" It should name the stage from the issue's labels, or say it cannot see them and
      point to the Agent team tab. If it runs a tool such as scope-issue or guesses a stage, the fix is not live there.
   2. "Who can solve this issue?" This is the question to record.
