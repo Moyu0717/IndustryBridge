@@ -132,6 +132,15 @@ and Hackathon use AI on a shared daily free-tier budget; if they say the AI is b
 Record on a **production** install (no DEV tag), in project IBD "IndustryBridge Demo", issue IBD-1. Read the lines;
 actions are in brackets.
 
+- **Rovo part:** record it on the site that has issue MOBL-58, and check first that Rovo chat still opens there. A site
+  on Jira Free cannot show it. If only the DEV version is installed there, install the production version first with
+  the install link. Then open MOBL-58, pick the **IndustryBridge Concierge** without a DEV tag and try:
+  1. "What stage is this issue at?" It should name the stage from the issue's labels, or say it cannot see them and
+     point to the Agent team tab. If it runs a tool such as scope-issue or guesses a stage, the fix is not live there.
+  2. "Who can solve this issue?" This is the question to record.
+- **AI results change from run to run:** for the readiness score, the missing items and the recommended route, read what
+  is on screen. Words in {curly braces} are the ones to fill in.
+
 **0:00 Problem (15 s)**
 "This is a factory's Jira. They track problems here, like this one: their solder joint inspection flags thousands of
 good joints, and real defects still slip through. Who can solve it? Finding out usually takes weeks."
@@ -139,9 +148,9 @@ good joints, and real defects still slip through. Who can solve it? Finding out 
 
 **0:15 Brief & route (30 s)**
 [Open IndustryBridge, Brief & route, Generate brief.]
-"IndustryBridge for Jira starts by scoping the problem. The AI writes a structured brief, scores it 67 percent ready,
-lists what's missing, like budget and timeline, and recommends a route: here, a solution company, with the
-alternatives and why."
+"IndustryBridge for Jira starts by scoping the problem. The AI writes a structured brief, scores it {score on screen}
+percent ready, lists what's missing, like {one or two gaps on screen}, and recommends a route: here, {route on
+screen}, with the alternatives and why."
 
 **0:45 Bridge plan (40 s)**
 [Bridge plan tab, Build Bridge plan, click through Experts, Companies, Evidence.]
@@ -162,7 +171,7 @@ hackathons, and plans a balanced student team with a reason for every seat."
 conflicts: this cheap cloud bid breaks the on-premise rule."
 
 **2:20 Rovo (25 s)**
-[Rovo chat, IndustryBridge Concierge, "Who can solve this issue?"]
+[On MOBL-58: Rovo chat, IndustryBridge Concierge, ask "Who can solve this issue?" and show the answer.]
 "Everything is also a Rovo agent team, a concierge and six specialists with ten actions, and an MCP server, so you can just ask."
 
 **2:45 Overview and close (15 s)**
