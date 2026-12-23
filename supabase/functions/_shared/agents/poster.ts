@@ -168,7 +168,7 @@ export const posterDesigner: AgentDef = {
 async function step(ctx: AgentContext, poster: any, program: any) {
   const qa: unknown[] = poster.qa ?? [];
   const drafts: any[] = poster.drafts ?? [];
-  const site = (() => { try { return Deno.env.get("SITE_URL"); } catch { return undefined; } })() ?? "https://industrybridge.netlify.app";
+  const site = (() => { try { return Deno.env.get("SITE_URL"); } catch { return undefined; } })() ?? "https://neohxy.github.io/industrybridge-prototype/";
 
   if (poster.step === "brief") {
     // art_director
