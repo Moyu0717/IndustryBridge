@@ -20,7 +20,7 @@ export const AGENT_LIMITS = {
 };
 
 const ALLOWED_ORIGINS = [
-  /^https:\/\/neohxy\.github\.io$/, /^https:\/\/[a-z0-9-]+\.netlify\.app$/,
+  /^https:\/\/neohxy\.github\.io$/,
   /^http:\/\/localhost(:\d+)?$/, /^http:\/\/127\.0\.0\.1(:\d+)?$/,
 ];
 

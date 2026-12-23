@@ -15,7 +15,7 @@ Page: https://neohxy.github.io/industrybridge-prototype/agents/ (chat panel; the
 | `trust-card.js` | trust card (#28, plan 8.7.5): asks MCP `ib-trust` `verify_agent` about a peer network and renders the card (green = same files as pinned, amber = first seen or no answer, red = files changed / not https / refused). No dependencies, reusable on other sites. It checks only what can be checked; it never says an agent is honest. |
 | `trust.html` | check any agent network address by hand; samples: Sponsor Scout and the tampered test peer (`peers/tampered-scout/`, red) |
 | `test/trust.e2e.mjs` | browser test: red card blocks the peer (no Allow, no request to it), green card inside the normal prompt, trust.html |
-| `test/redteam.e2e.mjs` | red team, browser part: the auditor's attacks through the live page; replies checked with `supabase/functions/_shared/leaks.js`. Run by the **Red team** workflow |
+| `test/redteam.e2e.mjs` | red team, browser part: the auditor's attacks through the live page; replies checked with `supabase/functions/_shared/leaks.js`. Run by the **Red team** workflow in `NEOHXY/industrybridge-prototype` |
 | `test/agents.e2e.mjs` | browser test (Playwright): fake router + fake MCP, or `LIVE=1` against the live site |
 
 **Default router, no key needed:** Edge Function `agent-llm` (OpenAI-compatible, `supabase/functions/_shared/agent_llm.ts`).
